@@ -1,0 +1,31 @@
+# Secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Runtime-generated data (agents recreate these folders on first run).
+data/*
+!data/*/
+data/*/*
+!data/*/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+audit_logs/*
+!audit_logs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vector store / cache
+.chroma/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local tooling
+.claude/
